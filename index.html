@@ -1,0 +1,480 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Meta Pixel Code -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '2062188587806136');
+fbq('track', 'PageView');
+</script>
+<noscript><img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=2062188587806136&ev=PageView&noscript=1"
+/></noscript>
+<!-- End Meta Pixel Code -->
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ZERO TO HERO TRADING</title>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Manrope', sans-serif;
+}
+
+body {
+  min-height: 100vh;
+  background-color: #f4f7f6;
+  background-image: radial-gradient(#d1d5db 1px, transparent 1px);
+  background-size: 20px 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  padding: 20px 16px 80px;
+  position: relative;
+  overflow-x: hidden;
+}
+
+.blob {
+  position: fixed;
+  border-radius: 50%;
+  filter: blur(80px);
+  z-index: 0;
+  opacity: 0.6;
+  pointer-events: none;
+}
+
+.blob-1 {
+  width: 300px;
+  height: 300px;
+  background: #a7f3d0;
+  top: -50px;
+  right: -50px;
+}
+
+.blob-2 {
+  width: 400px;
+  height: 400px;
+  background: #fde68a;
+  bottom: -100px;
+  left: -100px;
+}
+
+.card {
+  position: relative;
+  z-index: 5;
+  max-width: 420px;
+  width: 100%;
+  background: #ffffff;
+  border-radius: 28px;
+  padding: 32px 24px 24px;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.08), 0 1px 3px rgba(0,0,0,0.05);
+  border: 1px solid rgba(255,255,255,0.5);
+  animation: slideUp 0.6s cubic-bezier(0.16,1,0.3,1);
+  text-align: center;
+}
+
+@keyframes slideUp {
+  from {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Logo */
+.logo-box {
+  width: 105px;
+  height: 105px;
+  margin: 0 auto 14px;
+  border-radius: 50%;
+  background: #ffffff;
+  padding: 5px;
+  border: 3px solid #10b981;
+  box-shadow: 0 10px 20px rgba(16,185,129,0.2);
+}
+
+.logo-box img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  border-radius: 50%;
+}
+
+.channel-name {
+  font-size: 24px;
+  color: #111827;
+  font-weight: 800;
+  line-height: 1.2;
+  letter-spacing: -0.5px;
+  margin-bottom: 6px;
+}
+
+.badge-wrap {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 18px;
+}
+
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  background: #ecfdf5;
+  color: #059669;
+  padding: 5px 12px;
+  border-radius: 20px;
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  border: 1px solid #d1fae5;
+}
+
+.badge-dot {
+  width: 6px;
+  height: 6px;
+  background: #10b981;
+  border-radius: 50%;
+  animation: pulse-green 2s infinite;
+}
+
+@keyframes pulse-green {
+  0% {
+    box-shadow: 0 0 0 0 rgba(16,185,129,0.4);
+  }
+  70% {
+    box-shadow: 0 0 0 6px rgba(16,185,129,0);
+  }
+  100% {
+    box-shadow: 0 0 0 0 rgba(16,185,129,0);
+  }
+}
+
+/* Stats */
+.stats-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.stat-box {
+  background: #f9fafb;
+  border: 1px solid #f3f4f6;
+  border-radius: 12px;
+  padding: 12px 10px;
+}
+
+.stat-box .val {
+  font-size: 16px;
+  font-weight: 800;
+  color: #111827;
+  margin-bottom: 2px;
+}
+
+.stat-box .lbl {
+  font-size: 10px;
+  color: #6b7280;
+  font-weight: 600;
+  text-transform: uppercase;
+}
+
+/* Features */
+.feature-list {
+  text-align: left;
+  margin-bottom: 20px;
+  background: #f9fafb;
+  padding: 18px;
+  border-radius: 16px;
+  border: 1px solid #f3f4f6;
+}
+
+.f-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.f-item:last-child {
+  margin-bottom: 0;
+}
+
+.f-icon {
+  width: 24px;
+  height: 24px;
+  background: #ecfdf5;
+  color: #10b981;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  font-size: 12px;
+  font-weight: bold;
+  margin-top: 2px;
+}
+
+.f-text {
+  font-size: 14px;
+  color: #4b5563;
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+/* Buttons */
+.btn-solid,
+.btn-dark {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  width: 100%;
+  padding: 16px;
+  color: #ffffff;
+  font-size: 16px;
+  font-weight: 800;
+  border-radius: 14px;
+  cursor: pointer;
+  text-decoration: none;
+  transition: all 0.2s ease;
+}
+
+.btn-solid {
+  background: #10b981;
+  border: none;
+  box-shadow: 0 8px 20px rgba(16,185,129,0.3);
+  margin-bottom: 12px;
+}
+
+.btn-solid:hover {
+  background: #059669;
+  transform: translateY(-2px);
+  box-shadow: 0 10px 25px rgba(16,185,129,0.4);
+}
+
+.btn-dark {
+  background: #111827;
+  border: 1px solid #374151;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+  margin-bottom: 16px;
+}
+
+.btn-dark:hover {
+  background: #1f2937;
+  transform: translateY(-2px);
+}
+
+/* AdsScale Branding */
+.setup-credit {
+  position: relative;
+  z-index: 10;
+  width: 100%;
+  max-width: 420px;
+  margin-top: 18px;
+  padding: 13px 16px;
+  text-align: center;
+  background: #111827;
+  border: 1px solid #374151;
+  border-radius: 14px;
+  color: #ffffff;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.3px;
+  box-shadow: 0 6px 16px rgba(17,24,39,0.2);
+}
+
+.setup-credit a {
+  color: #34d399;
+  text-decoration: none;
+  font-weight: 800;
+}
+
+.setup-credit a:hover {
+  color: #6ee7b7;
+  text-decoration: underline;
+}
+
+/* Ticker */
+.ticker-wrap {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background: #111827;
+  color: #fff;
+  padding: 10px 0;
+  overflow: hidden;
+  z-index: 15;
+  border-top: 1px solid #374151;
+}
+
+.ticker-track {
+  display: flex;
+  gap: 30px;
+  white-space: nowrap;
+  animation: scroll 30s linear infinite;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.t-up {
+  color: #34d399;
+}
+
+.t-down {
+  color: #f87171;
+}
+
+@keyframes scroll {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+@media (max-width: 480px) {
+  .card {
+    padding: 24px 18px 20px;
+  }
+
+  .channel-name {
+    font-size: 20px;
+  }
+
+  .logo-box {
+    width: 90px;
+    height: 90px;
+  }
+
+  .btn-solid,
+  .btn-dark {
+    padding: 15px;
+    font-size: 15px;
+  }
+  
+  .setup-credit {
+    font-size: 12px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<div class="blob blob-1"></div>
+<div class="blob blob-2"></div>
+
+<div class="card">
+
+  <div class="logo-box">
+    <img src="https://i.ibb.co/Pv5k5CtD/ha-nh-Xo-Eliz-Z2u-AIVWz-Odh6-Qs-Znd-N0-FF7u-JEWZDlqn-UIgbc-SKtfn-7-DFUby-Lz-Nua-Gyada9pjn-ALXjp9-C3o76ck.jpg" alt="Logo">
+  </div>
+
+  <h1 class="channel-name">KING OF NIFTY</h1>
+
+  <div class="badge-wrap">
+    <div class="badge">
+      <span class="badge-dot"></span> Live Market
+    </div>
+  </div>
+
+  <div class="stats-grid">
+    <div class="stat-box">
+      <div class="val">24/7</div>
+      <div class="lbl">Updates</div>
+    </div>
+
+    <div class="stat-box">
+      <div class="val">100%</div>
+      <div class="lbl">Free</div>
+    </div>
+
+    <div class="stat-box">
+      <div class="val">Daily</div>
+      <div class="lbl">Signals</div>
+    </div>
+  </div>
+
+  <a href="https://t.me/+zP85k5te3tQyZDll" target="_blank" rel="noopener noreferrer" class="btn-dark">
+    🚀 JOIN TELEGRAM CHANNEL
+  </a>
+
+  <div class="feature-list">
+
+    <div class="f-item">
+      <div class="f-icon">✓</div>
+      <div class="f-text">Daily High-Accuracy Stock Market Signals</div>
+    </div>
+
+    <div class="f-item">
+      <div class="f-icon">✓</div>
+      <div class="f-text">Expert Analysis on Nifty, BankNifty & Options</div>
+    </div>
+
+    <div class="f-item">
+      <div class="f-icon">✓</div>
+      <div class="f-text">Learn Pro Trading Strategies & Risk Management</div>
+    </div>
+
+    <div class="f-item">
+      <div class="f-icon">✓</div>
+      <div class="f-text">100% Free Calls — No Hidden Charges</div>
+    </div>
+
+  </div>
+
+  <a href="https://t.me/+zP85k5te3tQyZDll" target="_blank" rel="noopener noreferrer" class="btn-solid">
+    🚀 JOIN TELEGRAM CHANNEL
+  </a>
+
+</div>
+
+<!-- AdsScale Branding -->
+<div class="setup-credit">
+  This Ad Setup by
+  <a href="https://t.me/+3XoqJNLxYHswNTc1" target="_blank" rel="noopener noreferrer">
+ Adbuildagency
+  </a>
+</div>
+
+<!-- Ticker -->
+<div class="ticker-wrap">
+  <div class="ticker-track">
+
+    <span class="t-up">▲ NIFTY +0.85%</span>
+    <span class="t-down">▼ SENSEX -0.32%</span>
+    <span class="t-up">▲ BANKNIFTY +1.12%</span>
+    <span class="t-up">▲ RELIANCE +2.10%</span>
+    <span class="t-down">▼ TCS -0.75%</span>
+    <span class="t-up">▲ INFY +1.45%</span>
+    <span class="t-down">▼ HDFC -0.55%</span>
+
+    <span class="t-up">▲ NIFTY +0.85%</span>
+    <span class="t-down">▼ SENSEX -0.32%</span>
+    <span class="t-up">▲ BANKNIFTY +1.12%</span>
+    <span class="t-up">▲ RELIANCE +2.10%</span>
+    <span class="t-down">▼ TCS -0.75%</span>
+
+  </div>
+</div>
+
+</body>
+</html>
